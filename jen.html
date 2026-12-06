@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Jennifer 💗</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ffd6e7, #ff9ecb);
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      .card {
+        background: white;
+        padding: 50px 35px;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(255, 0, 100, 0.2);
+        animation: aparecer 1.5s ease;
+      }
+
+      h1 {
+        color: #ff4f91;
+        font-size: 35px;
+        margin-bottom: 15px;
+      }
+
+      p {
+        color: #777;
+        font-size: 20px;
+      }
+
+      .heart {
+        font-size: 65px;
+        margin-bottom: 20px;
+        animation: latido 1s infinite;
+      }
+
+      @keyframes latido {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2);
+        }
+      }
+
+      @keyframes aparecer {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <div class="heart">💗</div>
+      <h1>Jennifer, eres adorable</h1>
+      <p>Nunca olvides lo especial que eres. 🌷</p>
+    </div>
+  </body>
+</html>
